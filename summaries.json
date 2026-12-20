@@ -1,0 +1,752 @@
+[
+  {
+    "business_id": "_ab50qdWOk0DdB6XOrBitw",
+    "name": "Acme Oyster House",
+    "city": "New Orleans",
+    "state": "LA",
+    "total_reviews": 7673,
+    "star_pct": {
+      "5": 47.5,
+      "4": 30.5,
+      "3": 12.6,
+      "2": 5.9,
+      "1": 3.6
+    },
+    "summary": "Reviewers overwhelmingly praised the chargrilled oysters, which came out sizzling in a garlicky butter sauce with cheese and bread for soaking up the juices. Many called them a must-try and a reason to stop by on any New Orleans visit. The raw oysters also drew praise for being big and fresh. Servers were often described as friendly, fast and entertaining, and people enjoyed the lively, casual atmosphere. The line out the door was a near-constant, but many found it moved faster than expected, especially for small parties, and felt the oysters were worth it.\n\nA smaller group felt the place was an overhyped tourist spot and said better seafood could be found nearby, with Felix's across the street named more than once. Dishes beyond the oysters were often called average, bland or salty, and some found portions small for the price or the chargrilled oysters tiny or burnt. Others complained of forgetful or inattentive waitresses, staff strictly enforcing seating rules, and long waits outside in the cold."
+  },
+  {
+    "business_id": "ac1AeYqs8Z4_e2X5M3if2A",
+    "name": "Oceana Grill",
+    "city": "New Orleans",
+    "state": "LA",
+    "total_reviews": 7516,
+    "star_pct": {
+      "5": 53.4,
+      "4": 24.7,
+      "3": 10.5,
+      "2": 6.2,
+      "1": 5.3
+    },
+    "summary": "Diners mostly praise the food as delicious, especially for a first taste of New Orleans cooking. Gator tail bites come up again and again, often ordered half fried and half blackened. Other favorites are the seafood gumbo, the chargrilled and Rockefeller oysters, the jambalaya pasta, and a sampler plate of local staples. Servers are often described as friendly and attentive. Many enjoy the lively, busy atmosphere, and some single out the courtyard seating. Many happy visitors call it a must-visit in the French Quarter and say it's worth the frequent line out front.\n\nUnhappy reviewers find the food bland and feel it doesn't live up to its popularity or its many glowing reviews. Some call it a tourist trap. Some say dishes tasted previously frozen or fried in old oil. Others say plates, including gumbo, arrived cold or lukewarm. A few describe managers handling complaints poorly. Most of these complaints come from older reviews, largely before 2016."
+  },
+  {
+    "business_id": "GXFMD0Z4jEVZBCsbPf4CTQ",
+    "name": "Hattie B’s Hot Chicken - Nashville",
+    "city": "Nashville",
+    "state": "TN",
+    "total_reviews": 6160,
+    "star_pct": {
+      "5": 62.3,
+      "4": 25.8,
+      "3": 7.8,
+      "2": 2.5,
+      "1": 1.6
+    },
+    "summary": "Fans call the chicken a must-visit in Nashville, with a crisp coating, juicy and tender meat, and real flavor under the heat. People like being able to pick their spice level, and many suggest that newcomers start at mild or medium because even medium can be intense. Pickles and white bread round out the plate. Popular extras include fries, the black-eyed pea salad and banana pudding, though opinions on the pimento mac and cheese vary. Reviewers describe the staff as friendly and patient, and they find the portions generous for the price. Lines are often long, but most say it's worth the wait. Ordering online ahead or going on a weekday helps.\n\nUnhappy reviewers say it doesn't live up to the hype and prefer other local hot chicken spots. A recurring complaint is that the heat is weaker than advertised. Some also found the chicken greasy, dry or salty, and the sides bland. Mixed-up takeout orders come up mainly in older reviews. Other complaints include staff not letting to-go customers sit or wait inside, plus long waits and hard parking."
+  },
+  {
+    "business_id": "oBNrLz4EDhiscSlbOl8uAw",
+    "name": "Ruby Slipper - New Orleans",
+    "city": "New Orleans",
+    "state": "LA",
+    "total_reviews": 5264,
+    "star_pct": {
+      "5": 58.4,
+      "4": 24.6,
+      "3": 8.7,
+      "2": 4.3,
+      "1": 4.0
+    },
+    "summary": "Reviewers most often praise the eggs Benedict, especially the Chicken St. Charles (fried chicken and a poached egg on a buttermilk biscuit) and the pulled-pork Eggs Cochon. Several like a combo option that lets you try two Benedicts at once. The Bananas Foster French toast gets mentions, and the house Bloody Mary topped with bacon is a favorite. Servers and bartenders are frequently described as friendly and helpful with recommendations, and the room feels lively. Many call it a must-do brunch stop when visiting New Orleans and say the food justifies the line.\n\nComplaints are less common and mostly about waits and service. Some describe waiting up to an hour for a table or for food, inattentive servers who had to be asked repeatedly, and orders that came out wrong. Food arriving cold or lukewarm is a recurring gripe. A few found the dishes underwhelming, especially grits with no salt. Others say groups who arrived later were seated before them."
+  },
+  {
+    "business_id": "iSRTaT9WngzB8JJ2YKJUig",
+    "name": "Mother's Restaurant",
+    "city": "New Orleans",
+    "state": "LA",
+    "total_reviews": 5254,
+    "star_pct": {
+      "5": 26.9,
+      "4": 27.7,
+      "3": 20.2,
+      "2": 12.6,
+      "1": 12.5
+    },
+    "summary": "More reviewers are happy than not. Fans see Mother's as a no-frills New Orleans institution for hearty Southern and Creole comfort food, and many call it a must-visit. The Ferdi Special po'boy, stacked with baked ham, roast beef and debris, is the most praised dish. People also like the house baked ham, jambalaya, crawfish étouffée and potato salad. Bread pudding gets mentioned too, though opinions on it are mixed. Portions are big. Lines often run out the door, but many say the order-at-the-counter system keeps them moving quickly, and the staff are often described as friendly and warm.\n\nA sizable share of reviewers call it an overhyped tourist trap that isn't worth the money and falls short of other local spots. They describe bland, flavorless food, especially the grits, and dishes that arrive cold, dry or soggy, sometimes including the Ferdi. Some report rude or indifferent counter staff. Several say the dining room is dirty. Others note servers asking for tips despite signs saying tips aren't accepted."
+  },
+  {
+    "business_id": "VQcCL9PiNL_wkGf-uF3fjg",
+    "name": "Royal House",
+    "city": "New Orleans",
+    "state": "LA",
+    "total_reviews": 5146,
+    "star_pct": {
+      "5": 40.9,
+      "4": 25.7,
+      "3": 14.1,
+      "2": 9.9,
+      "1": 9.4
+    },
+    "summary": "Most reviewers come away happy. The charbroiled oysters are the dish people mention most, and the crab claws simmered in a buttery garlic sauce are another favorite. Diners also praise Cajun and Creole staples such as crawfish étouffée, plus the bread pudding for dessert. Many describe their server and the staff as friendly and helpful. The French Quarter setting and the upstairs balcony overlooking the street get plenty of love, though a few found the balcony cramped. Groups appreciate the large menu, and several visitors call it a good first meal in New Orleans.\n\nThe complaints are less common but consistent, and they appear across the years rather than only in older reviews. The main one is long waits for food after ordering, sometimes well over half an hour. Diners say they had to ask staff about their meals, and that dishes then arrived cold or lukewarm, as if they had been sitting out. Others found the cooking mediocre or overcooked compared with other local spots and wondered how the restaurant earned such strong ratings."
+  },
+  {
+    "business_id": "PP3BBaVxZLcJU54uP_wL6Q",
+    "name": "Pat's King of Steaks",
+    "city": "Philadelphia",
+    "state": "PA",
+    "total_reviews": 4293,
+    "star_pct": {
+      "5": 20.2,
+      "4": 26.9,
+      "3": 23.4,
+      "2": 15.7,
+      "1": 13.8
+    },
+    "summary": "Happy reviewers often frame a visit as a must-do stop on a Philadelphia trip, and many compare it with Geno's across the street and pick Pat's. They praise chopped steak that's hot and juicy, especially ordered with Cheez Whiz and onions in the local shorthand. Even Whiz skeptics say they were won over. The self-serve peppers and condiments on the side get mentioned, and so does a line that looks long but moves fast, with sandwiches handed over almost instantly. It's cash only, so bring bills. Late-night hours are a plus for many.\n\nComplaints are common too. Critics call it an overhyped tourist trap living on its TV fame, and say locals know better places nearby. The meat is often described as dry, bland, chewy, cold, or skimpy, on bread that's soggy or stale. Several feel it's a waste of money. Rude, rushed counter staff come up too, though mostly in older reviews. Recent ones tend to call the service friendly."
+  },
+  {
+    "business_id": "1b5mnK8bMnnju_cvU65GqQ",
+    "name": "Biscuit Love: Gulch",
+    "city": "Nashville",
+    "state": "TN",
+    "total_reviews": 4247,
+    "star_pct": {
+      "5": 53.5,
+      "4": 23.1,
+      "3": 13.7,
+      "2": 6.2,
+      "1": 3.4
+    },
+    "summary": "Most diners leave happy, and the bonuts are the big draw. These fried biscuit-dough bites come with lemon mascarpone and blueberry compote, and reviewers call them a must-order. The chicken biscuit sandwiches also get a lot of love, especially the East Nasty with sausage gravy and the spicier Princess, with fans praising tender, flavorful fried chicken. The line is often long, but people say it moves quickly, food arrives fast once you order, and staff are friendly and helpful. Several suggest coming early or on a weekday to avoid the worst of the wait.\n\nUnhappy reviewers mostly feel the place doesn't live up to its hype. Their most common complaint, oddly, is the biscuits themselves: dry, dense, hard or stale-tasting, with some saying they've had better almost anywhere. Others found the gravy and overall food bland, said dishes arrived cold, or felt the long wait wasn't worth it. A few also mention spotty table service when it's busy."
+  },
+  {
+    "business_id": "I_3LMZ_1m2mzR0oLIOePIg",
+    "name": "Pappy's Smokehouse",
+    "city": "St. Louis",
+    "state": "MO",
+    "total_reviews": 4093,
+    "star_pct": {
+      "5": 65.4,
+      "4": 22.0,
+      "3": 8.1,
+      "2": 3.0,
+      "1": 1.6
+    },
+    "summary": "Most reviewers love this place, and the ribs are the star. People describe them as tender and juicy, with a smoky flavor and a crisp crust that many say is good enough without sauce. The sides earn frequent praise too, especially the sweet potato fries, green beans and vinegar-based coleslaw. The line is often long, but many say it moves quickly, food reaches the table almost right away, and staff are friendly and check in during the meal. Regulars advise arriving early because meats sell out for the day. Many call it a favorite they return to on every trip to St. Louis.\n\nA smaller group feels it doesn't live up to its reputation. They describe dry, bland meat, especially the brisket and pulled pork, and say they've had better barbecue elsewhere. Some find waits of an hour or more not worth it, or are frustrated when items run out. Most of these complaints come from older reviews."
+  },
+  {
+    "business_id": "yPSejq3_erxo9zdVYTBnZA",
+    "name": "Los Agaves",
+    "city": "Santa Barbara",
+    "state": "CA",
+    "total_reviews": 3889,
+    "star_pct": {
+      "5": 69.2,
+      "4": 19.5,
+      "3": 5.6,
+      "2": 2.4,
+      "1": 3.3
+    },
+    "summary": "Reviewers overwhelmingly loved this place, often calling it their favorite Mexican spot in Santa Barbara. The salsa bar was the standout, with many salsas ranging from mild to very spicy, served with free chips that staff kept refilling. Diners praised the food as fresh and flavorful with generous portions. The house burrito with shrimp and fish in chipotle sauce came up repeatedly, as did the side salad and its creamy dressing. Staff were described as friendly, attentive and quick to keep things moving despite the crowds.\n\nComplaints were uncommon. The most frequent were about service: orders that came out slowly or wrong, so people at the same table ate at different times, and occasional brusque responses when customers asked about missing food. Some visitors who chose the place for its high online ratings found the food merely fine. Others mentioned long lines, a hectic order-at-the-counter setup, a small parking lot, and rising prices."
+  },
+  {
+    "business_id": "IkY2ticzHEn4QFn8hQLSWg",
+    "name": "Geno's Steaks",
+    "city": "Philadelphia",
+    "state": "PA",
+    "total_reviews": 3428,
+    "star_pct": {
+      "5": 10.2,
+      "4": 14.7,
+      "3": 22.3,
+      "2": 23.5,
+      "1": 29.2
+    },
+    "summary": "Fans love the classic order of a cheesesteak with Cheez Whiz and onions. They describe flavorful, juicy meat in large whole slices rather than shredded bits, well-cooked onions, and soft, fresh bread. Many say the line moves quickly and sandwiches come out almost immediately. Several reviewers advise learning the local ordering shorthand beforehand, bringing cash, and remembering that fries and drinks come from a separate window. Some treat a visit as a fun, essential Philly experience, often paired with a taste test against Pat's across the street.\n\nCritics call it an overhyped tourist trap and say the sandwich isn't worth the money. Common complaints are dry, bland, or tough meat, too little of it, and cheese that isn't fully melted. Many found Pat's or other local shops better. Staff are often described as rude or gruff, especially toward people who hesitate while ordering. Many reviewers were also offended by a sign telling customers to order in English, calling it xenophobic or racist, though these complaints come mostly from older reviews."
+  },
+  {
+    "business_id": "QHWYlmVbLC3K6eglWoHVvA",
+    "name": "Datz",
+    "city": "Tampa",
+    "state": "FL",
+    "total_reviews": 3388,
+    "star_pct": {
+      "5": 51.5,
+      "4": 26.0,
+      "3": 10.2,
+      "2": 6.9,
+      "1": 5.3
+    },
+    "summary": "Most reviewers enjoy Datz and describe the food as delicious. Its playful comfort-food menu gets frequent praise, especially the mac and cheese (fried bites, a skillet side, and the burger that uses mac and cheese as buns), along with monkey bread, deli sandwiches like the Reuben, and the house chips. Portions are large. Fans like the quirky, eclectic decor, the upstairs seating, the dessert cases and the wide craft beer selection featuring local breweries. Servers are often called friendly and attentive, and many people call it a favorite they return to again and again.\n\nUnhappy reviewers mostly complain about slow or careless service. They describe long waits for food, orders the kitchen lost or got wrong, servers who disappeared, and managers who did little to help. Others found dishes bland, cold or poorly made for the high prices, and called the place overhyped. Parking is tight, a point even fans mention. These detailed complaints come mostly from reviews written between 2012 and 2017."
+  },
+  {
+    "business_id": "9PZxjhTIU7OgPIzuGi89Ew",
+    "name": "El Vez",
+    "city": "Philadelphia",
+    "state": "PA",
+    "total_reviews": 3264,
+    "star_pct": {
+      "5": 34.9,
+      "4": 38.8,
+      "3": 17.3,
+      "2": 6.0,
+      "1": 3.0
+    },
+    "summary": "Most reviewers enjoy El Vez, and the margaritas are the biggest draw, especially the blood orange version and the pitchers. The guacamole gets frequent praise, with many varieties to choose from; the spicy crab version is a standout. People also like the tacos, particularly the mahi-mahi, and the enchiladas. The decor comes up again and again as fun, colorful and lively, with a spinning bicycle over the bar and an old photo booth. Fans recommend it for brunch, happy hour, dates and groups, and many describe it as a favorite spot.\n\nThe main complaint is value. Critics find it overpriced for small portions and say the food is mediocre, bland or not as good as the hype around this Stephen Starr restaurant. Some say you can find better Mexican food elsewhere for less. Others mention noise, crowding and long waits. Reviews also describe unwelcoming hosts and slow or inattentive service, but these complaints come mostly from older reviews."
+  },
+  {
+    "business_id": "L5LLN0RafiV1Z9cddzvuCw",
+    "name": "Ulele",
+    "city": "Tampa",
+    "state": "FL",
+    "total_reviews": 3179,
+    "star_pct": {
+      "5": 55.0,
+      "4": 22.0,
+      "3": 11.5,
+      "2": 6.1,
+      "1": 5.4
+    },
+    "summary": "Reviewers most often praise the setting: a renovated historic water works building on the Hillsborough River by the Riverwalk, with striking brick, stained glass, and a riverside lawn and patio that make waiting for a table pleasant. The food is widely called delicious, especially the seafood. Charbroiled oysters, crab mac and cheese, okra fries, and the house-made ice cream served in a coconut shell come up again and again. Many also describe friendly, knowledgeable servers and say they'd recommend the place to locals and visitors alike.\n\nA smaller group feels the restaurant is overhyped. Some say they waited a long time to be seated even with a reservation, though these complaints cluster in the first couple of years after it opened. Others describe slow or inattentive service and managers who didn't follow up when something went wrong. Food complaints focus on inconsistency: steaks not cooked to the requested temperature, overcooked fish, and bland dishes that didn't match the price."
+  },
+  {
+    "business_id": "ctHjyadbDQAtUFfkcAFEHw",
+    "name": "Zahav",
+    "city": "Philadelphia",
+    "state": "PA",
+    "total_reviews": 3173,
+    "star_pct": {
+      "5": 71.9,
+      "4": 17.2,
+      "3": 6.4,
+      "2": 2.8,
+      "1": 1.7
+    },
+    "summary": "Reviewers loved the modern Israeli and Middle Eastern food, often calling it among the best meals they'd had. The salatim, a spread of small vegetable salads, and the hummus with warm, freshly baked laffa bread were frequent highlights. Fried cauliflower, crispy haloumi, eggplant dishes, and the lamb shoulder were also praised. Many recommended the tasting menu shared family-style, which let a group sample much of the menu and left them very full. Desserts drew praise for unusual flavor combinations, and service was often described as warm and knowledgeable. Many felt it was worth the effort of booking well in advance.\n\nA minority felt it didn't live up to the hype and found the food merely decent. Complaints about tiny portions and high prices came mostly from older reviews; later tasting-menu diners described plenty of food. Several found dishes too salty, and a few got lukewarm food. Others described servers as pushy about drinks, condescending, or inattentive, and a couple found the room loud."
+  },
+  {
+    "business_id": "VAeEXLbEcI9Emt9KGYq9aA",
+    "name": "The Pharmacy",
+    "city": "Nashville",
+    "state": "TN",
+    "total_reviews": 3105,
+    "star_pct": {
+      "5": 45.4,
+      "4": 29.3,
+      "3": 13.8,
+      "2": 7.2,
+      "1": 4.3
+    },
+    "summary": "Most reviewers are happy with this East Nashville burger spot. They praise the burgers, especially the Farm Burger topped with ham, bacon and a fried egg, and the stroganoff burger. The house-made sodas and malts, the tater tots, and the soft, locally baked buns also get frequent mentions, though a few people find the buns too doughy. The large beer selection, with many German options, is popular, as are the house sausages and the vegetarian burgers. Many love the outdoor beer garden with picnic tables and string lights. Joining the online waitlist before arriving helps with the crowds.\n\nComplaints center on waits and service. Unhappy diners describe long waits for a table, slow kitchens, orders that were forgotten or arrived cold, and servers who disappeared or were rude. Some also found the burgers dry or bland, or felt the place is overhyped. Many of the harshest service complaints date from the restaurant's early months, and others note there's little room to wait when it's crowded."
+  },
+  {
+    "business_id": "dsfRniRgfbDjC8os848B6A",
+    "name": "Bern's Steak House",
+    "city": "Tampa",
+    "state": "FL",
+    "total_reviews": 3028,
+    "star_pct": {
+      "5": 64.7,
+      "4": 14.1,
+      "3": 8.8,
+      "2": 6.5,
+      "1": 5.9
+    },
+    "summary": "Reviewers largely loved Bern's as a special-occasion splurge. The after-dinner tour of the kitchen and the huge wine cellar was a frequent highlight, along with the enormous wine list and helpful wine recommendations. Many praised the French onion soup and the fact that steak dinners came with soup, salad, a baked potato and vegetables, which made the prices feel reasonable. The upstairs dessert room, with its private booths, was often called a must-do. Diners also described knowledgeable, attentive servers and steaks cooked well, and many said they would recommend it.\n\nA smaller group found it overrated. They said the steaks were overcooked, bland or no better than cheaper places, and not worth the money. Others waited long past their reservation time or waited a long while for servers. Some found staff dismissive when they asked for fixes and said managers didn't follow up. Several birthday or group celebrations left people disappointed."
+  },
+  {
+    "business_id": "U3grYFIeu6RgAAQgdriHww",
+    "name": "Brophy Bros - Santa Barbara",
+    "city": "Santa Barbara",
+    "state": "CA",
+    "total_reviews": 3003,
+    "star_pct": {
+      "5": 45.1,
+      "4": 31.1,
+      "3": 13.4,
+      "2": 5.8,
+      "1": 4.6
+    },
+    "summary": "Diners most often praise the fresh seafood, especially the raw oysters and clams, and many call the New England clam chowder among the best they've had, thick and loaded with clams. Fish and chips, fried calamari, garlic baked clams, seafood pasta, cioppino and sea bass also earn compliments, along with the free sourdough bread. The harbor setting is a big draw, with outdoor seats overlooking the marina. Many happy reviewers describe prices as reasonable and staff as friendly, and they consider the place a lively, busy local landmark worth the wait for a table.\n\nUnhappy reviewers often call it overrated after reading glowing reviews. They describe overcooked, rubbery, dry or bland seafood, and some suggest sticking to the chowder and bar-style items rather than entrées. Waits of up to an hour are common, and parking can be hard. Other complaints involve being ignored by servers or treated rudely by hosts and staff, though these service complaints come mostly from older reviews."
+  },
+  {
+    "business_id": "6ajnOk0GcY9xbb5Ocaw8Gw",
+    "name": "Barbuzzo",
+    "city": "Philadelphia",
+    "state": "PA",
+    "total_reviews": 2974,
+    "star_pct": {
+      "5": 52.9,
+      "4": 30.3,
+      "3": 10.2,
+      "2": 3.9,
+      "1": 2.8
+    },
+    "summary": "Reviewers overwhelmingly come away happy, and the salted caramel budino is the star. Many call it the dessert they'd return for and urge others to save room. The sheep's milk ricotta appetizer with bread and the cheese-stuffed meatballs also get frequent raves, along with the gnocchi. People enjoy ordering several small plates to share, and many call it a Philly favorite they'd recommend. They describe the warm, intimate room as good for a date and praise attentive, knowledgeable servers. Several advise booking ahead because tables are hard to get.\n\nThe most common gripe is how cramped it is. Tables sit very close together, and even some happy diners mention bumping neighbors. Unhappy reviewers describe rude hosts or staff, being moved or kept waiting despite plans, wrong or forgotten orders, and slow replacement dishes. A group of mostly older reviews, largely from the early 2010s, found the food bland or poorly cooked and felt the place didn't live up to its hype."
+  },
+  {
+    "business_id": "3YqUe2FTCQr0pPVK8oCv6Q",
+    "name": "Columbia Restaurant",
+    "city": "Tampa",
+    "state": "FL",
+    "total_reviews": 2916,
+    "star_pct": {
+      "5": 46.9,
+      "4": 24.8,
+      "3": 12.4,
+      "2": 8.3,
+      "1": 7.5
+    },
+    "summary": "Fans call the Ybor City landmark a must-visit and praise the delicious Spanish and Cuban food. Favorites include the warm Cuban bread served to every diner, the 1905 salad finished tableside, the Cuban sandwich, ropa vieja and the white chocolate bread pudding. The sangria is a highlight, often ordered by the pitcher and mixed at the table, and the mojitos get similar love. People enjoy the atmosphere of the huge, historic building, with its tilework and many dining rooms. The flamenco dinner show is often recommended. Many describe the service as friendly and attentive, and suggest reserving ahead because it gets busy.\n\nUnhappy diners mostly complain about service. They describe waiters who disappear for long stretches, slow food and drinks, and feeling ignored, especially once the room fills up. Others find the food overrated, saying dishes are bland or not fresh and too expensive for the quality. Several felt disappointed after high expectations or a special occasion and said they wouldn't return."
+  },
+  {
+    "business_id": "C9K3579SJgLPp0oAOM29wg",
+    "name": "Peg Leg Porker",
+    "city": "Nashville",
+    "state": "TN",
+    "total_reviews": 2909,
+    "star_pct": {
+      "5": 58.7,
+      "4": 25.4,
+      "3": 9.9,
+      "2": 3.9,
+      "1": 2.2
+    },
+    "summary": "Reviewers mostly rave about the dry-rub ribs, describing them as smoky, well seasoned, and so tender they fall off the bone. The pulled pork sandwich topped with slaw gets frequent praise, as do the sides, especially the creamy shell-pasta mac and cheese, the smoky baked beans, and the smoked green beans. Many say the line looks long but moves quickly and the food arrives soon after ordering. Staff are often called friendly, and people enjoy the casual, laid-back counter-service setup, the patio, and the local beers on tap. Several call it a must-visit for barbecue in Nashville.\n\nUnhappy reviewers say the place doesn't live up to its hype or its ratings. The most common complaint is that the ribs are dry or tough, with the rub sitting on top while the meat lacks flavor or smoke. Some call the food merely average and name other Nashville barbecue spots they prefer. A few describe rude encounters with specific staff, and parking nearby is often described as a hassle."
+  },
+  {
+    "business_id": "oIH5YWPy_g61YXM6R900Wg",
+    "name": "Puckett's Grocery & Restaurant",
+    "city": "Nashville",
+    "state": "TN",
+    "total_reviews": 2794,
+    "star_pct": {
+      "5": 39.1,
+      "4": 30.9,
+      "3": 15.7,
+      "2": 8.3,
+      "1": 5.9
+    },
+    "summary": "Fans praise the Southern comfort food, especially the fried green tomatoes, the skillet mac and cheese, the Piggy Mac (mac and cheese with pork), barbecue plates, brisket and fried chicken. Portions are generous, and the desserts get raves. Many mention friendly, helpful servers who offer menu tips and even suggestions for other places to visit in town. The live music and lively, rustic atmosphere are a big draw, though a few note it can get loud enough to make conversation hard. The place is often packed, so happy diners recommend reservations or arriving early.\n\nComplaints, which are less common, center on the food and service. Unhappy reviewers describe dishes arriving cold or lukewarm and meats like pulled pork, brisket and ribs coming out dry or fatty. Some found the barbecue and mac and cheese bland. Others describe slow service, waits of up to an hour for food, servers who disappeared after delivering plates, and staff who seemed dismissive or rude when asked for help. A couple also mention mix-ups with reservations."
+  },
+  {
+    "business_id": "skY6r8WAkYqpV7_TxNm23w",
+    "name": "Boathouse at Hendry's Beach",
+    "city": "Santa Barbara",
+    "state": "CA",
+    "total_reviews": 2588,
+    "star_pct": {
+      "5": 49.2,
+      "4": 25.8,
+      "3": 11.3,
+      "2": 6.6,
+      "1": 7.1
+    },
+    "summary": "Most reviewers love this place, and the beachfront setting is the main draw. People describe ocean views through big windows and from a patio right by the sand, with sunsets and the sound of waves, plus a dog beach next door. Brunch is the favorite meal, with crab cake eggs Benedict, chowder fries and boozy drinks coming up again and again. Diners also praise the fresh seafood, happy hour deals and friendly, attentive servers. Many call it a go-to spot for showing visitors around Santa Barbara. Even fans warn that weekends get packed, waits can run long, and the shared parking lot is hard to navigate.\n\nThe complaints center on service rather than food. Unhappy diners describe waiting a long time to be seated despite reservations or pagers, watching later arrivals get tables first, and dealing with curt staff at the host stand. Others say servers disappeared mid-meal or forgot orders, and that managers did little to make things right."
+  },
+  {
+    "business_id": "J0joPXxmN-_9Lzafspqdbw",
+    "name": "Peg's Glorified Ham N Eggs",
+    "city": "Reno",
+    "state": "NV",
+    "total_reviews": 2552,
+    "star_pct": {
+      "5": 60.0,
+      "4": 23.5,
+      "3": 8.3,
+      "2": 4.3,
+      "1": 3.9
+    },
+    "summary": "Most reviewers are happy with Peg's and often call it one of the best breakfast spots in Reno, a place locals send visitors. Portions are a frequent highlight. Plates are big enough to share or take home, and several people say the prices feel fair for the amount of food. Fans praise the huevos rancheros, the Hawaiian dishes such as the loco moco and Hawaiian breakfast plate, the French toast, and the crispy hash browns. The staff are often described as friendly and quick. Some reviewers enjoy sitting at the counter to watch the busy kitchen, and a few mention free validated parking in the nearby garage.\n\nComplaints are less common. The main one is service: long waits for food, slow or missing refills, and delays settling the bill, sometimes made worse by servers or managers who came across as curt or dismissive. Weekend lines can be long. A few found the food bland, overcooked, or served lukewarm, and some felt prices were high. Two people disliked cramped tables squeezed in near the restrooms."
+  },
+  {
+    "business_id": "SZU9c8V2GuREDN5KgyHFJw",
+    "name": "Santa Barbara Shellfish Company",
+    "city": "Santa Barbara",
+    "state": "CA",
+    "total_reviews": 2444,
+    "star_pct": {
+      "5": 41.8,
+      "4": 30.0,
+      "3": 13.2,
+      "2": 7.5,
+      "1": 7.5
+    },
+    "summary": "Most reviewers are happy here. The big draw is fresh local seafood eaten at the end of Stearns Wharf with ocean views. You can sit indoors, at the bar or on the patio, or order from the takeout window and eat at tables on the pier. Favorites include the rock crab, Santa Barbara uni, the sweet box crab and a creamy clam chowder. Many call the food delicious and the staff friendly and efficient, and visitors describe it as a must-try stop despite the touristy setting.\n\nUnhappy reviewers mostly say the food was bland. They single out the lobster roll, crab cakes, fried seafood and coleslaw as lacking flavor. Several, mostly writing in 2020 and 2021, got lukewarm or cold dishes, especially the onion rings. The calamari sandwich let down people who expected fried pieces rather than a breaded patty, and some found the rock crab short on meat. Waits of half an hour to over an hour come up often. Critics felt the prices were high for what they got and wondered how the place earned its strong reputation."
+  },
+  {
+    "business_id": "DXDoh8MNrqjtXsZnkuk4hA",
+    "name": "Frenchy's Rockaway Grill",
+    "city": "Clearwater Beach",
+    "state": "FL",
+    "total_reviews": 2335,
+    "star_pct": {
+      "5": 42.7,
+      "4": 30.8,
+      "3": 14.7,
+      "2": 5.8,
+      "1": 6.0
+    },
+    "summary": "Diners mostly praise the location, right on Clearwater Beach with Gulf views, especially from the outdoor deck where people watch the sunset. Many describe a fun, casual, beachy atmosphere, with live music at the bar. The grouper sandwich is the signature dish, offered in several styles, and reviewers also call out the she-crab soup, the crab fries and the fresh seafood as delicious. Staff are often described as friendly and helpful with menu suggestions, and many reviewers say they'd come back or have been returning for years.\n\nEven fans warn that it gets crowded and loud, with waits for tables and parking that's hard to find. Unhappy reviewers say the food didn't live up to the hype: bland, overcooked or ordinary for the price, with some feeling they were paying for the view. The other main complaint is service. Several describe rude or dismissive hosts, bartenders and servers, and staff or managers who refused simple requests or wouldn't fix problems."
+  },
+  {
+    "business_id": "UFCN0bYdHroPKu6KV5CJqg",
+    "name": "The Eagle",
+    "city": "Indianapolis",
+    "state": "IN",
+    "total_reviews": 2312,
+    "star_pct": {
+      "5": 65.1,
+      "4": 23.3,
+      "3": 7.6,
+      "2": 1.9,
+      "1": 2.2
+    },
+    "summary": "Reviewers overwhelmingly praise the fried chicken, describing it as juicy, tender and crispy with a bit of a kick, and many say it's the best they've had. The house spicy honey drizzled on top gets frequent mentions, and the creamy, cheesy mac and cheese is treated as a must-order. Sides like mashed potatoes, sweet potato crock, spoonbread, biscuits and cheesy grits also earn compliments, as does the spicy fried chicken sandwich. People enjoy the lively, rustic setting, the patio and the drinks, and several mention friendly, quick service.\n\nComplaints are a small minority. The most common is the noise and communal seating, with some guests saying it was too loud to talk and unpleasant to sit beside strangers. Others describe long waits, rude hosts or servers, mixed-up bills and food that arrived lukewarm. Takeout problems come up in some reviews, especially more recent ones, including missing items like the spicy honey and confusion over how to place an order."
+  },
+  {
+    "business_id": "UCMSWPqzXjd7QHq7v8PJjQ",
+    "name": "Prep & Pastry",
+    "city": "Tucson",
+    "state": "AZ",
+    "total_reviews": 2230,
+    "star_pct": {
+      "5": 64.7,
+      "4": 20.3,
+      "3": 7.7,
+      "2": 4.0,
+      "1": 3.3
+    },
+    "summary": "Diners widely see this as a standout Tucson brunch spot. They praise creative, from-scratch versions of breakfast classics, and the duck confit dishes come up again and again as favorites. The baked goods get plenty of love, especially the scones and the doughnut-croissant hybrids. Reviewers also enjoy the brunch drinks, including flavored mimosas. Staff are often described as friendly and knowledgeable about the menu, and a few people mention drinks being comped after a long wait. The airy, rustic, cutely decorated room adds to the appeal, and many call it a place they return to often.\n\nThe most common complaint is waiting. Tables can take half an hour to an hour at busy brunch times, and some unhappy diners describe slow food, long waits for the check, forgotten orders, or inattentive servers. Others found certain dishes too salty, bland, dry, or small for the price, and some call the place overhyped. The room can get very loud, and parking is tight."
+  },
+  {
+    "business_id": "iRIHK8-EwpeffwvoO4nzIA",
+    "name": "Broadway Oyster Bar",
+    "city": "St. Louis",
+    "state": "MO",
+    "total_reviews": 2170,
+    "star_pct": {
+      "5": 62.9,
+      "4": 24.1,
+      "3": 5.9,
+      "2": 2.4,
+      "1": 4.6
+    },
+    "summary": "Diners love the New Orleans–style food and the party atmosphere. Oysters are the headline, both raw and chargrilled, and shrimp dishes like shrimp and grits, voodoo shrimp, and fried shrimp come up again and again, along with the alligator cheesecake and etouffee. Many reviewers say the place feels like a slice of Bourbon Street in St. Louis, with nightly live music, a lively patio, and an easy walk from Busch Stadium. Servers are often described as friendly and attentive. Regulars say the weekend waits are worth it.\n\nComplaints are much less common and mostly center on how problems get handled. Unhappy diners describe managers who were dismissive or unwilling to accommodate them when food was sent back or a group's plans changed. A few were also put off by owner replies to reviews. Some found the Cajun dishes not traditional, with bland or dried-out sides. Slow service and door charges during band nights appear mainly in older reviews. Several reviewers, including fans, note the music can be too loud for conversation."
+  },
+  {
+    "business_id": "ReV4Q3rEJ8neicQPc6pC0w",
+    "name": "St. Elmo Steak House",
+    "city": "Indianapolis",
+    "state": "IN",
+    "total_reviews": 2079,
+    "star_pct": {
+      "5": 54.4,
+      "4": 22.7,
+      "3": 11.1,
+      "2": 7.7,
+      "1": 4.1
+    },
+    "summary": "Diners loved the famous shrimp cocktail: big shrimp in a cocktail sauce loaded with horseradish, hot enough to make eyes water, which many called a must-order. The steaks, especially the filet, were often praised as tender and cooked exactly as requested. Reviewers also liked the navy bean soup, lobster bisque and bread basket. Many described attentive, polished service and an old-school, historic room lined with celebrity photos, and recommended it for special occasions or business dinners. Most called it expensive but worth it.\n\nUnhappy reviewers most often said the prices were too high for what they got. Several felt the restaurant was overrated and coasting on its reputation, and some compared the steaks unfavorably to chain steakhouses. A recurring problem was steaks arriving at the wrong doneness, such as rare orders coming out medium or the reverse. Others found their steaks dry, bland or tough. A few complained about inattentive waiters, and some found the horseradish overpowering."
+  },
+  {
+    "business_id": "2BMk_drsikKWslJCXmQtjQ",
+    "name": "Rooster - Downtown",
+    "city": "St. Louis",
+    "state": "MO",
+    "total_reviews": 2023,
+    "star_pct": {
+      "5": 37.6,
+      "4": 31.2,
+      "3": 13.4,
+      "2": 9.7,
+      "1": 8.0
+    },
+    "summary": "Fans mostly come for brunch, and the crepes are the main draw. Reviewers like the long menu of savory and sweet options, especially ones with goat cheese, sirloin or spicy chicken. The Slinger, a big plate of sausage, eggs, potatoes and gravy over a biscuit or bread, gets plenty of praise, as does the long list of Bloody Marys and mimosas. Many describe the servers as friendly and attentive. People also enjoy the downtown setting, the décor and the focus on locally sourced ingredients. Satisfied diners outnumber unhappy ones by a wide margin.\n\nThe most common complaint is slow service. People describe long waits for a table on busy weekends, then waiting again to order, to get food and to get the check. Some say they sat without being greeted, had to ask repeatedly for water or utensils, or got the wrong order. Food that arrived cold, especially the breakfast potatoes, comes up several times. These service complaints appear across the years of reviews rather than in one period."
+  },
+  {
+    "business_id": "jbJTF1zVmZsk4hea8hoeVA",
+    "name": "Fork",
+    "city": "Boise",
+    "state": "ID",
+    "total_reviews": 1872,
+    "star_pct": {
+      "5": 54.5,
+      "4": 24.9,
+      "3": 11.5,
+      "2": 5.7,
+      "1": 3.4
+    },
+    "summary": "Reviewers mostly describe Fork as a great downtown Boise spot with delicious food and friendly, attentive servers. The warm butter cake with ice cream and fruit is a standout dessert, and the asparagus fries with ranch are a favorite starter. Diners also praise the burgers and short ribs, the brunch and cocktails, and the emphasis on local ingredients and Idaho wines. Locals and visitors alike call it a favorite and recommend it highly. Several mention it gets busy, so reserving ahead helps.\n\nA smaller group of diners complain mainly about slow service. They describe long waits for appetizers and entrées, drinks that weren't refilled, and orders that went astray. Some say the delay ruined the food, with burgers arriving overcooked and dishes coming out cold. A few found the menu unremarkable and felt they could get a better burger elsewhere for less. These detailed complaints come mostly from older reviews, and one more recent reviewer noted improved service."
+  },
+  {
+    "business_id": "GuzbBFraIq-fbkjfvaTRvg",
+    "name": "Mesa Verde",
+    "city": "Santa Barbara",
+    "state": "CA",
+    "total_reviews": 1862,
+    "star_pct": {
+      "5": 81.8,
+      "4": 10.0,
+      "3": 4.3,
+      "2": 2.1,
+      "1": 1.8
+    },
+    "summary": "Reviewers overwhelmingly praised this plant-based restaurant as one of the best vegan spots around, and many said even meat eaters would enjoy it. They called the food delicious, creative and full of flavor, with fresh, locally sourced ingredients and attractive presentation. The tacos, especially the mushroom and jackfruit versions, came up again and again, along with the empanadas. The baklava and other desserts were frequent highlights. Many diners described the staff as friendly and attentive, and some said the owner went out of his way to make guests feel welcome. Several also enjoyed the patio.\n\nComplaints were much less common and centered on service. Unhappy diners described long waits for a table or food, staff who ignored them, and water that never got refilled. Several felt prices were high for small portions, and a few found dishes too salty or poorly made. Some 2021 reviews described a decline after the pandemic, with no host, slow service and higher prices."
+  },
+  {
+    "business_id": "R8t9g5nvi7VFyS8zsgmj8Q",
+    "name": "Salt + Smoke",
+    "city": "St. Louis",
+    "state": "MO",
+    "total_reviews": 1788,
+    "star_pct": {
+      "5": 57.0,
+      "4": 25.3,
+      "3": 9.7,
+      "2": 4.4,
+      "1": 3.6
+    },
+    "summary": "Most reviewers love it. The brisket gets the most praise, described as tender and smoky, with burnt ends a favorite. The ribs, pulled pork, chicken and smoked wings also get strong marks, and several people say the meat doesn't need sauce, though the house sauces on the table are well liked. The sides stand out more than at a typical barbecue spot, especially the white cheddar cracker mac and cheese. The cheddar popover that comes with plates is a frequent hit. Fans also mention a strong bourbon and cocktail list, generous portions, and friendly servers who know the menu.\n\nComplaints focus mostly on service, and most of these come from reviews written soon after opening around 2014 and 2015. People describe slow, disorganized meals: long stretches without a server, long waits for a table, forgotten or wrong orders, and takeout orders that ran late or were missing items. Some found the food disappointing, with dry mac and cheese or wings, or meat that lacked flavor."
+  },
+  {
+    "business_id": "cQIh4YJlVtZI9TLF5_smOg",
+    "name": "The Shaved Duck",
+    "city": "St. Louis",
+    "state": "MO",
+    "total_reviews": 1781,
+    "star_pct": {
+      "5": 56.8,
+      "4": 26.4,
+      "3": 10.4,
+      "2": 4.0,
+      "1": 2.4
+    },
+    "summary": "Fans praise the smoked meats, especially brisket tender enough to cut easily, burnt ends, ribs, and a smoked meatloaf with a glaze that won over skeptics. The cheese-and-rib-meat smothered fries come up again and again as a must-order starter, and sides like mac and cheese and cornbread also get love. Many enjoy the craft beer list, which leans local, plus the cozy, small dining room, the neighborhood setting, and live music. Servers are often described as friendly and helpful with recommendations.\n\nUnhappy diners mostly describe service breakdowns: servers vanishing after taking an order, long waits for food or the check, and having to flag down other staff. Because the space is small, waits for tables can run long, sometimes well past what the host quoted. A few reviews from the mid-2010s complain about takeout orders being refused or inconsistent explanations about the policy. Others found some meats dry or bland and portions small for the price."
+  },
+  {
+    "business_id": "S_jfDqc2TUhkraTpeZgqjg",
+    "name": "Bakersfield",
+    "city": "Indianapolis",
+    "state": "IN",
+    "total_reviews": 1689,
+    "star_pct": {
+      "5": 54.1,
+      "4": 29.5,
+      "3": 10.4,
+      "2": 3.7,
+      "1": 2.2
+    },
+    "summary": "Diners rave about the guacamole, which many call the best in Indy and describe as fresh and chunky. The margaritas get similar praise: they're strong and not too sweet, with house and spicy versions and pitchers for sharing. The queso is a frequent favorite. Many find the tacos flavorful and enjoy trying several. Fans love the fun, lively vibe, including the western decor, country music, patio, and Mass Ave location. Many treat it as a go-to spot for drinks and snacks with friends, and the staff often get credit for being friendly and handling the crowds well.\n\nComplaints are a minority view. The most common is long waits at busy times, sometimes an hour or more. Some find the tacos small and pricey for what you get, and a few call them bland or say better Mexican food can be found elsewhere in town. These food complaints come mostly from the early years. Others mention noise that makes conversation hard, rowdy crowds, and occasional inattentive service."
+  },
+  {
+    "business_id": "teFjQxUqT8c-yxQdoILDVQ",
+    "name": "Nada",
+    "city": "Indianapolis",
+    "state": "IN",
+    "total_reviews": 1663,
+    "star_pct": {
+      "5": 56.5,
+      "4": 26.4,
+      "3": 9.6,
+      "2": 4.2,
+      "1": 3.4
+    },
+    "summary": "Reviewers mostly love the place, and the striking interior comes up again and again: the lighting, tiles, bar and even the bathrooms. It's a lively downtown spot that people pick for date nights and celebrations. The menu is a creative, non-traditional take on Mexican food, sometimes with Asian touches. Favorites include the crispy pork belly tacos (often with an added egg), fish and salmon tacos, the cheesy queso with fresh house-made chips, chili-glazed potatoes, and churros. Many describe servers as friendly and knowledgeable about the menu. Making a reservation on weekends is a common tip.\n\nComplaints often start at the host stand, where staff are described as cold or dismissive and reluctant to seat walk-ins even with tables open. Other unhappy diners mention slow or inattentive servers. Many feel the tacos are tiny and overpriced, and some found the chips greasy and the food underwhelming. Several reviews from 2019 and 2020 say the menu shrank, old favorites disappeared and quality slipped."
+  },
+  {
+    "business_id": "8yR12PNSMo6FBYx1u5KPlw",
+    "name": "Bru Burger Bar - Indianapolis",
+    "city": "Indianapolis",
+    "state": "IN",
+    "total_reviews": 1658,
+    "star_pct": {
+      "5": 49.6,
+      "4": 32.9,
+      "3": 10.7,
+      "2": 4.2,
+      "1": 2.7
+    },
+    "summary": "Diners often call this one of their favorite burger spots in Indianapolis. They praise inventive, flavorful burgers that are cooked to the temperature you choose, with the Provencal and the garlic three-cheese often singled out. The house-made ketchup gets frequent mention, as do the beer-battered onion rings and the peach white chocolate bread pudding. Many enjoy the patio on Mass Ave for people-watching and the lively, welcoming setting. They also describe friendly, helpful servers and a good craft beer lineup.\n\nComplaints are much less common. The main ones are long waits, both for a table on busy nights and occasionally for food after ordering. Several unhappy diners say burgers ordered medium arrived overcooked, and some found the burgers ordinary or overpriced. A few say the fries tasted frozen, overcooked or greasy. Others describe inattentive or curt staff, including hosts who wouldn't seat larger groups even with open tables outside. Several of those seating complaints date from around 2013."
+  },
+  {
+    "business_id": "LZzDvgfpkd4nI3E4L9wF1w",
+    "name": "El Charro Cafe",
+    "city": "Tucson",
+    "state": "AZ",
+    "total_reviews": 1617,
+    "star_pct": {
+      "5": 36.5,
+      "4": 22.9,
+      "3": 14.8,
+      "2": 12.1,
+      "1": 13.6
+    },
+    "summary": "Most reviewers praise the food, especially the carne seca, a shredded beef that the restaurant dries in the sun. Several call it the dish to order. The chimichangas also get a lot of love, and many mention the restaurant's claim to have invented them. Margaritas, chips and salsa, generous portions, and happy hour deals come up often too. Fans enjoy the setting: an old family home with rooms full of history, plus a patio. Many value its long family-run heritage as a Tucson landmark worth a visit, and several describe the staff as friendly.\n\nComplaints center on service. Unhappy reviewers describe long waits to be seated, even with reservations, and inattentive servers who leave tables waiting for drinks and orders. Some large groups were annoyed by an automatic tip after slow service. Several say large-party and event bookings were mishandled, such as a promised patio being switched to a basement room. Others describe rude, dismissive treatment from managers or the owner's family. A minority find the food average for the price and say Tucson has better Mexican options."
+  },
+  {
+    "business_id": "Gb5nFcTgOBWeMrmCIbxqJA",
+    "name": "Two Chicks",
+    "city": "Reno",
+    "state": "NV",
+    "total_reviews": 1549,
+    "star_pct": {
+      "5": 60.1,
+      "4": 21.0,
+      "3": 7.9,
+      "2": 6.3,
+      "1": 4.8
+    },
+    "summary": "Diners mostly describe Two Chicks as a favorite breakfast and brunch spot in Midtown Reno. They praise fresh, flavorful food from a menu that covers both breakfast and lunch. Eggs Benedict with vegetable fritters, pork chop and eggs, and biscuits and gravy come up again and again. The house coffee earns unusual enthusiasm. Reviewers also like the bright, cozy farmhouse decor and friendly, attentive servers. Many say the meal is worth the wait for a table.\n\nComplaints center on slow service. Unhappy reviewers describe long waits to be seated and long waits for food after ordering, sometimes without an apology or a drink refill. Some say orders arrived wrong or cold. Eggs were sometimes over- or undercooked, and even happy customers note underdone potatoes or hash browns. Several unhappy reviewers say an owner or manager was dismissive when they raised problems. Many of the harshest accounts come from the first months after opening in 2014. Parking nearby is frequently described as difficult."
+  },
+  {
+    "business_id": "zZ01WQlcpI1_n806WKV3bA",
+    "name": "Culinary Dropout",
+    "city": "Tucson",
+    "state": "AZ",
+    "total_reviews": 1355,
+    "star_pct": {
+      "5": 43.5,
+      "4": 24.2,
+      "3": 16.8,
+      "2": 8.5,
+      "1": 7.1
+    },
+    "summary": "Most reviewers enjoy Culinary Dropout, and the big draw is the fun, lively atmosphere. The space is huge, with indoor and outdoor seating and games like ping pong, cornhole, shuffleboard, and foosball, which makes it popular with groups, families, and people bringing dogs. Many call the food delicious, especially the soft pretzels with cheese fondue, the fried chicken, and the homemade chips and dip. Servers often come across as friendly and attentive, and several people say they'd recommend it or return.\n\nThe most common complaint is noise. It's often too loud to hold a conversation. Unhappy diners also describe seating trouble: long waits even with reservations, being ignored or put at large communal tables or high tops, and being refused other open tables. Others report slow or inattentive service, long waits for drinks and food, dishes arriving cold or soggy, and prices that feel high for ordinary food. Many of these complaints come from the first year or so after opening."
+  },
+  {
+    "business_id": "lEi0T3m96A2NXXDSn7569A",
+    "name": "Wild River Grille",
+    "city": "Reno",
+    "state": "NV",
+    "total_reviews": 1329,
+    "star_pct": {
+      "5": 52.1,
+      "4": 24.8,
+      "3": 10.8,
+      "2": 7.4,
+      "1": 5.0
+    },
+    "summary": "Reviewers love the setting along the Truckee River in downtown Reno, especially the patio in warm weather and the live music there during summer. Many describe the food as delicious, with repeat praise for the crab cakes, mushroom ravioli, fish dishes and duck. The happy hour gets compliments for its drinks, appetizers and reasonable prices, and lunch visits are also well liked. Servers are often called friendly and attentive. Several people suggest making a reservation because it gets busy.\n\nHappy visits are the common experience, but a smaller group of diners reports real problems. The most frequent complaint is slow service: long waits to be greeted, to order, and especially for food, sometimes close to an hour. Dishes are also said to come out wrong. Diners mention overcooked or inconsistent steaks, undercooked items, and food that arrived cold. Some found the staff inattentive or unfriendly, particularly with large groups. Several felt the prices were too high for what they got."
+  },
+  {
+    "business_id": "muxda1cSVtplETqTfYVgZA",
+    "name": "HUB Restaurant & Ice Creamery",
+    "city": "Tucson",
+    "state": "AZ",
+    "total_reviews": 1329,
+    "star_pct": {
+      "5": 38.4,
+      "4": 33.4,
+      "3": 15.1,
+      "2": 7.9,
+      "1": 5.1
+    },
+    "summary": "Most reviewers are happy with HUB, and its house-made ice cream is the biggest draw. People praise the wide range of flavors and say staff let you sample freely before choosing. Favorite dishes include the prime rib fries topped with cheese sauce and onions, the pastrami sandwiches and burgers, the chicken pot pie, and the mac and cheese. Many like the stylish downtown setting for dates or nights out, along with the drinks. Reviewers often single out friendly, attentive servers by name. Regulars note it gets busy and suggest booking a table. A couple of reviewers mention that parking nearby is a hassle.\n\nUnhappy reviewers mostly describe service breakdowns. They report wrong or missing items, one plate arriving long after the rest, and cold bread. Several say servers or managers were rude or brushed off problems, and that promised discounts for mistakes didn't appear on the bill. Some found the food overpriced or no better than chain restaurants. The order mix-ups come up mostly in older reviews from the restaurant's early years."
+  },
+  {
+    "business_id": "I_mCFePUG2MGuH-zuws7bA",
+    "name": "Great Full Gardens-Midtown",
+    "city": "Reno",
+    "state": "NV",
+    "total_reviews": 1284,
+    "star_pct": {
+      "5": 69.3,
+      "4": 18.5,
+      "3": 6.0,
+      "2": 3.6,
+      "1": 2.6
+    },
+    "summary": "Reviewers overwhelmingly praise this café for its food and its range of dietary options. Vegans and vegetarians appreciate how much of the menu suits them, and gluten-free choices are also noted. People describe the food as fresh and delicious, and many call it among the best in Reno. The tomato soup gets repeated praise, and the Liège waffles and bruschetta also come up. Staff are often described as friendly, cheerful and attentive, and several reviewers mention the welcoming, quirky atmosphere and say they'd definitely return.\n\nComplaints are much less common and mostly center on service. Unhappy diners describe long waits to be greeted, to order and to get food, with servers who rarely checked back. Some say orders came out wrong, such as missing items or the wrong soup. A few found their food cold or bland, and a couple reported billing mistakes. Most of these complaints come from older reviews."
+  },
+  {
+    "business_id": "TDKBPcViJQDMrdUm6a9XZA",
+    "name": "The Depot Craft Brewery Distillery",
+    "city": "Reno",
+    "state": "NV",
+    "total_reviews": 1282,
+    "star_pct": {
+      "5": 43.3,
+      "4": 30.6,
+      "3": 12.8,
+      "2": 8.0,
+      "1": 5.4
+    },
+    "summary": "Reviewers most often praise the building, a restored historic train depot whose original details, like the bank vault door in a restroom, give it a memorable atmosphere. Drinkers like having house-brewed beers, spirits distilled on site, and creative cocktails all under one roof, and happy hour gets mentioned as a good deal. The food is often called delicious, with the fries, Brussels sprouts, house-made condiments, and weekend brunch singled out. Many describe friendly, attentive staff and call it a go-to Reno spot for groups or for showing off the city to visitors.\n\nComplaints center on service. Unhappy diners describe long waits for a table or for food, slow or inattentive servers, orders that came out wrong, and staff who seemed dismissive when problems came up. Others found the food inconsistent, mentioning meat cooked well beyond or short of what they asked for, along with high prices. A cluster of these complaints dates from the early months after opening, but reports of uneven service continue in later reviews."
+  },
+  {
+    "business_id": "WSx9-iYYyST_umny9sJBFg",
+    "name": "The Parish",
+    "city": "Tucson",
+    "state": "AZ",
+    "total_reviews": 1253,
+    "star_pct": {
+      "5": 61.1,
+      "4": 24.3,
+      "3": 7.8,
+      "2": 3.8,
+      "1": 3.1
+    },
+    "summary": "Reviewers rave about the Drunken Angel, a rich angel hair pasta with shrimp and crawfish in a creamy sauce, and many call it their go-to dish. The bacon popcorn is a favorite starter for sharing, and the shrimp and grits, served with collard greens, and the hush puppies with their dipping sauce also get frequent praise. People enjoy the creative cocktails made with house-infused spirits and the funky, relaxed Southern pub feel, with live music noted by a few. Portions are often described as hearty, service as friendly, and many say they'd happily return or recommend it.\n\nComplaints are far less common. The most frequent is slow or inattentive service, including waiting a long time to be acknowledged, having to flag down servers, and hostess mix-ups. Several unhappy diners got food that arrived cold or wasn't heated through. Others found dishes overcooked or bland, saying the Cajun flavors felt toned down. Many of these complaints come from earlier years, though some appear in later reviews too."
+  },
+  {
+    "business_id": "3SM8CZuY5MiAruczCm556w",
+    "name": "Barbacoa Grill",
+    "city": "Boise",
+    "state": "ID",
+    "total_reviews": 1136,
+    "star_pct": {
+      "5": 62.1,
+      "4": 16.7,
+      "3": 9.0,
+      "2": 5.8,
+      "1": 6.3
+    },
+    "summary": "Diners most often praise the tableside guacamole, mixed to their preferred spice level, and the hot rock filet, a steak served on a sizzling stone and finished with a flaming cognac sauce. Fans call the food delicious, from steaks and seafood to sides like risotto and mac and cheese, plus showy desserts such as the fried ice cream. The eclectic, over-the-top decor, lively energy and lake views from the patio make it a popular celebration and date-night spot. Reviewers also mention friendly, attentive servers and a two-for-one happy hour. Regulars advise booking ahead because it's usually busy.\n\nComplaints center on service: long waits before a server shows up, rude or indifferent hostesses, and dishes arriving late or cold. Several people who asked for a manager felt brushed off. Some say the hot rock leaves steaks over- or undercooked. Critics also find the decor gaudy, the room loud and the prices too high for the quality. Most of these detailed complaints come from earlier years, especially around 2014."
+  },
+  {
+    "business_id": "w_4xUt-1AyY2ZwKtnjW0Xg",
+    "name": "Bittercreek Alehouse",
+    "city": "Boise",
+    "state": "ID",
+    "total_reviews": 1034,
+    "star_pct": {
+      "5": 55.0,
+      "4": 27.5,
+      "3": 9.7,
+      "2": 3.6,
+      "1": 4.3
+    },
+    "summary": "Reviewers mostly praise Bittercreek as a favorite downtown spot. The large, rotating beer list with plenty of local options gets the most attention, and staff often let guests sample before ordering. Popular dishes include the duck poutine with gravy, the burgers, and the mac and cheese, with several mentions of good vegetarian and lighter choices too. People like the setting: an old building with dark wood inside and a patio along 8th Street that suits warm evenings. Many describe the staff as friendly, attentive and knowledgeable about the beer.\n\nComplaints mostly concern service. Unhappy reviewers describe rude or dismissive servers and hosts, long waits to be seated or served even when the room looked empty, and problems being brushed off rather than fixed. Many of these come from 2020 and 2021, including clashes over pandemic seating and party-size rules. A few found the place packed and loud at busy times, with service slipping. The food draws occasional criticism too, especially bland wings and oversalted dishes."
+  },
+  {
+    "business_id": "snTpO07JxjGhwJbE4RDFIA",
+    "name": "Goldy's Breakfast Bistro",
+    "city": "Boise",
+    "state": "ID",
+    "total_reviews": 969,
+    "star_pct": {
+      "5": 59.6,
+      "4": 21.8,
+      "3": 8.0,
+      "2": 5.3,
+      "1": 5.3
+    },
+    "summary": "Reviewers often called Goldy's their favorite breakfast spot in Boise and said it was worth the wait. The eggs Benedict drew the most praise, especially the hollandaise, and the corned beef hash and biscuits and gravy also got raves. Many mentioned generous portions, friendly and efficient staff, and a cozy, eclectic room. Waiting diners liked being able to pass the time at the affiliated coffee shop around the corner.\n\nComplaints centered on waiting. Reviewers described long waits for a table and sometimes very slow food once seated, including servers forgetting orders. Several described rude or dismissive servers and hosts, with such reports appearing from older reviews through 2021. Prices were a frequent gripe, even among happy customers, with extras like toast or omelet add-ins seen as costly. Some found the space cramped and noisy, with tables packed close together. A few visitors, drawn by the glowing reviews, thought the food was merely okay and the place overrated."
+  },
+  {
+    "business_id": "UBX73ZWgCdgom4nv0UeGvg",
+    "name": "Border Cafe",
+    "city": "Newark",
+    "state": "DE",
+    "total_reviews": 775,
+    "star_pct": {
+      "5": 43.9,
+      "4": 27.1,
+      "3": 10.1,
+      "2": 7.6,
+      "1": 11.4
+    },
+    "summary": "Fans see this as a dependable, inexpensive spot for Tex-Mex with a Cajun twist. Reviewers often praise the free, refillable chips and salsa, the margaritas, and the large portions at low prices. Fajitas, blackened dishes such as chicken and salmon, and the crawfish quesadilla come up as favorites. The place is described as constantly busy and loud, but several people note that even with a packed lot you usually get seated fairly quickly, and that service is fast and friendly.\n\nMost complaints are about rigid house rules and how managers enforce them. Several reviewers were frustrated that servers and managers refused take-out or boxing up a full extra entree, a complaint that appears across many years. Others describe trouble seating large groups, strict drink rules, and managers who handled problems poorly. Some critics found the food bland or mass-market. A few longtime regulars felt the quality had slipped, mentioning chips and other items coming out nearly burnt."
+  }
+]

@@ -1,0 +1,5 @@
+pyspark>=4.0,<4.2
+pandas>=2.2,<3
+pyarrow
+ipykernel
+anthropic>=2,<3
